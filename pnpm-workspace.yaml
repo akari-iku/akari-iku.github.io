@@ -8,5 +8,5 @@ allowBuilds:
 #   argparse : removes sprintf-js (GHSA-hp3w-g68c-fv3c, no patched release) from js-yaml 3 via gray-matter.
 #              js-yaml 3 uses argparse only in its CLI, which this project does not call.
 overrides:
-  katex: ^0.19.0
+  katex: ^0.19.1
   argparse: ^2.0.1
