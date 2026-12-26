@@ -7,6 +7,9 @@ allowBuilds:
 #   katex    : GHSA-238p-pmpm-9mq7 (fixed >=0.18.2); rehype-katex / micromark-extension-math still pin ^0.16
 #   argparse : removes sprintf-js (GHSA-hp3w-g68c-fv3c, no patched release) from js-yaml 3 via gray-matter.
 #              js-yaml 3 uses argparse only in its CLI, which this project does not call.
+#   satori>fflate : GHSA-px8p-9vwx-vf98 (fixed >=0.7.5); satori 0.33.5 pins fflate 0.7.3 exactly.
+#              satori stays on 0.33.x because newer releases change the OGP layout (see src/lib/og-image.ts).
 overrides:
   katex: ^0.19.1
   argparse: ^2.0.1
+  "satori>fflate": 0.7.5
